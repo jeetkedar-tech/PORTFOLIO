@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!--
+    index.html — Home Page
+    Portfolio of Jeet Kedar | BTech IT | MITAOE
+  -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jeet Kedar | BTech IT Student</title>
+
+  <!-- Favicon (text-based emoji placeholder) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>" />
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar">
+    <div class="container">
+
+      <!-- Brand / logo -->
+      <a href="index.html" class="nav-logo">
+        jeet<span>.kedar()</span>
+      </a>
+
+      <!-- Hamburger button (shown on mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Navigation links -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html"    class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+    </div>
+  </nav>
+  <!-- ================================================= -->
+
+  <!-- ===================== MAIN ====================== -->
+  <main class="page-wrapper">
+    <div class="container">
+
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="hero-content">
+
+          <!-- Small label above name -->
+          <p class="hero-intro">// Hello, World!</p>
+
+          <!-- Main heading -->
+          <h1>
+            Jeet Kedar<span class="cursor"></span>
+          </h1>
+
+          <!-- Subtitle -->
+          <p class="hero-subtitle">
+            BTech — Information Technology &nbsp;·&nbsp; MITAOE, Pune
+          </p>
+
+          <!-- Short intro paragraph -->
+          <p class="hero-desc">
+            I'm a first-year engineering student who loves building things with code.
+            Curious about how software works at every layer — from logic gates to web
+            apps. Currently exploring Python, Java, and the fundamentals of networking.
+          </p>
+
+          <!-- Skill badges -->
+          <div class="hero-badges">
+            <span class="tag">Python</span>
+            <span class="tag">Java</span>
+            <span class="tag">C Language</span>
+            <span class="tag">SQL</span>
+            <span class="tag">HTML &amp; CSS</span>
+          </div>
+
+          <!-- CTA buttons -->
+          <div class="hero-cta">
+            <a href="projects.html" class="btn btn-solid">View Projects</a>
+            <a href="contact.html"  class="btn btn-outline">Get in Touch</a>
+          </div>
+
+        </div><!-- /.hero-content -->
+
+        <!-- Quick info strip at bottom of hero -->
+        <div class="info-strip">
+
+          <div class="info-item">
+            <div class="label">College</div>
+            <div class="value">MITAOE</div>
+          </div>
+
+          <div class="info-item">
+            <div class="label">Year</div>
+            <div class="value">1st Year</div>
+          </div>
+
+          <div class="info-item">
+            <div class="label">Course</div>
+            <div class="value">BTech IT</div>
+          </div>
+
+          <div class="info-item">
+            <div class="label">Focus</div>
+            <div class="value">Problem Solving</div>
+          </div>
+
+        </div><!-- /.info-strip -->
+
+      </section><!-- /.hero -->
+
+    </div><!-- /.container -->
+  </main>
+  <!-- ================================================= -->
+
+  <!-- ===================== FOOTER ==================== -->
+  <footer>
+    <p>&copy; <span>2025</span> Jeet Kedar &mdash; Built with HTML, CSS &amp; JavaScript</p>
+  </footer>
+  <!-- ================================================= -->
+
+  <!-- ===================== JS ======================== -->
+  <script>
+    // ---- Mobile hamburger menu toggle ----
+    const hamburger = document.getElementById('hamburger');
+    const navLinks  = document.getElementById('nav-links');
+
+    hamburger.addEventListener('click', function () {
+      // Toggle the 'open' class to show/hide links on mobile
+      navLinks.classList.toggle('open');
+    });
+
+    // Close menu when a link is clicked (on mobile)
+    navLinks.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        navLinks.classList.remove('open');
+      });
+    });
+  </script>
+
+</body>
+</html>

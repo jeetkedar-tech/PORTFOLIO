@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!--
+    projects.html — Projects Page
+    Portfolio of Jeet Kedar | BTech IT | MITAOE
+    This is the most detailed page — each project is elaborated
+    with description, what was learned, and technical context.
+  -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Jeet Kedar</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">jeet<span>.kedar()</span></a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  <!-- ================================================= -->
+
+  <!-- ===================== MAIN ====================== -->
+  <main class="page-wrapper">
+    <div class="container">
+
+      <section class="projects-section">
+
+        <!-- Page heading -->
+        <div class="section-heading">
+          <p class="section-label">// projects.html</p>
+          <h2>Projects</h2>
+          <p class="muted" style="margin-top: 0.5rem; font-size: 0.85rem;">
+            A mix of physical engineering models and conceptual software/tech ideas explored during 1st year.
+          </p>
+        </div>
+
+        <!-- ===== Project Cards Grid ===== -->
+        <div class="projects-grid">
+
+          <!-- ===================================================
+               PROJECT 1: TRUSS MODEL
+               =================================================== -->
+          <div class="project-card">
+
+            <!-- Header: title + domain badge -->
+            <div class="project-header">
+              <h3 class="project-title">📐 Truss Model</h3>
+              <span class="project-domain">Civil / Structural Engineering</span>
+            </div>
+
+            <!-- Short description -->
+            <p class="project-desc">
+              Designed and built a physical truss model as part of an engineering workshop. A truss is a
+              structure made of triangular units used in bridges, roofs, and towers to efficiently
+              distribute loads. The project involved understanding how forces travel through each
+              member of the structure without causing deformation or failure.
+            </p>
+
+            <!-- Two-column breakdown -->
+            <div class="project-details">
+
+              <div class="project-detail-block">
+                <h4>What I Learned</h4>
+                <p>
+                  Understood the concept of static equilibrium — how every joint in a structure
+                  must balance the forces acting on it. Learned to identify tension and compression
+                  members and why triangles are the most stable geometric shape in structural design.
+                  Applied basic engineering math to estimate load capacity.
+                </p>
+              </div>
+
+              <div class="project-detail-block">
+                <h4>Technical Explanation</h4>
+                <p>
+                  A truss works by converting all external loads (gravity, weight) into axial forces
+                  along its members. The method of joints was used to analyze each node.
+                  Materials were chosen based on their compressive vs. tensile strength. This project
+                  introduced me to the real-world application of vectors and force diagrams from
+                  Engineering Mechanics.
+                </p>
+              </div>
+
+            </div><!-- /.project-details -->
+
+            <!-- Tags -->
+            <div class="project-tags">
+              <span class="tag">Structural Design</span>
+              <span class="tag">Load Distribution</span>
+              <span class="tag">Engineering Mechanics</span>
+              <span class="tag">Physical Model</span>
+            </div>
+
+          </div><!-- /.project-card (Truss) -->
+
+
+          <!-- ===================================================
+               PROJECT 2: CANNON MAKING
+               =================================================== -->
+          <div class="project-card">
+
+            <div class="project-header">
+              <h3 class="project-title">💣 Cannon Making</h3>
+              <span class="project-domain">Mechanical / Physics</span>
+            </div>
+
+            <p class="project-desc">
+              Built a small-scale working cannon model as part of an applied physics exploration.
+              The goal was to understand the mechanical principles behind projectile launch systems —
+              specifically how pressure, force, and angle affect the trajectory of a launched object.
+              The model helped visualize Newton's laws of motion in action.
+            </p>
+
+            <div class="project-details">
+
+              <div class="project-detail-block">
+                <h4>What I Learned</h4>
+                <p>
+                  Gained a hands-on understanding of Newton's Third Law — every action has an equal
+                  and opposite reaction. Observed how launch angle directly affects range and height
+                  of the projectile. Learned how gas pressure converts into kinetic energy, and why
+                  controlled release of that pressure is critical for consistent results.
+                </p>
+              </div>
+
+              <div class="project-detail-block">
+                <h4>Technical Explanation</h4>
+                <p>
+                  Projectile motion is governed by two independent components — horizontal (constant
+                  velocity) and vertical (acceleration due to gravity). The optimal launch angle
+                  for maximum range is 45°. In the model, a compression chamber held pressurized air;
+                  when released, it converted potential energy into kinetic energy of the projectile.
+                  This directly connected to Physics equations: v = u + at and s = ut + ½at².
+                </p>
+              </div>
+
+            </div>
+
+            <div class="project-tags">
+              <span class="tag">Projectile Motion</span>
+              <span class="tag">Newton's Laws</span>
+              <span class="tag">Pressure Mechanics</span>
+              <span class="tag">Applied Physics</span>
+            </div>
+
+          </div><!-- /.project-card (Cannon) -->
+
+
+          <!-- ===================================================
+               PROJECT 3: PARACHUTE MAKING
+               =================================================== -->
+          <div class="project-card">
+
+            <div class="project-header">
+              <h3 class="project-title">🪂 Parachute Making</h3>
+              <span class="project-domain">Aerodynamics / Safety Systems</span>
+            </div>
+
+            <p class="project-desc">
+              Constructed a functional miniature parachute and tested it by dropping a weighted
+              object from a height. The project explored the physics of air resistance and drag
+              — understanding how surface area slows an object's descent and how safety mechanisms
+              in engineering are designed to protect payloads.
+            </p>
+
+            <div class="project-details">
+
+              <div class="project-detail-block">
+                <h4>What I Learned</h4>
+                <p>
+                  Learned the concept of terminal velocity — the point at which drag force equals
+                  gravitational force and acceleration stops. Understood that a larger parachute
+                  canopy increases drag surface area, thereby reducing descent speed.
+                  Also explored how material choice (porosity, weight) affects parachute efficiency.
+                </p>
+              </div>
+
+              <div class="project-detail-block">
+                <h4>Technical Explanation</h4>
+                <p>
+                  Drag force (F_d) is calculated as: F_d = ½ × ρ × v² × C_d × A, where ρ is air
+                  density, v is velocity, C_d is the drag coefficient, and A is the cross-sectional
+                  area. By maximizing A (canopy size) and choosing a material with high C_d, we slow
+                  the descent rate. This is the same principle used in real-world parachutes for
+                  cargo drops and aerospace recovery systems.
+                </p>
+              </div>
+
+            </div>
+
+            <div class="project-tags">
+              <span class="tag">Air Resistance</span>
+              <span class="tag">Terminal Velocity</span>
+              <span class="tag">Drag Force</span>
+              <span class="tag">Safety Mechanism</span>
+            </div>
+
+          </div><!-- /.project-card (Parachute) -->
+
+
+          <!-- ===================================================
+               PROJECT 4: SOIL COLLECTOR VIA DRONE
+               =================================================== -->
+          <div class="project-card">
+
+            <div class="project-header">
+              <h3 class="project-title">🚁 Soil Collector via Drone</h3>
+              <span class="project-domain">AgriTech / Automation Concept</span>
+            </div>
+
+            <p class="project-desc">
+              A conceptual project exploring how drones could be used to automate soil sample
+              collection across large agricultural fields. Instead of manual sampling (which is
+              time-consuming and often inconsistent), a drone equipped with a small mechanical
+              collector arm could autonomously navigate a field, collect soil from multiple zones,
+              and return data to a central system for analysis.
+            </p>
+
+            <div class="project-details">
+
+              <div class="project-detail-block">
+                <h4>What I Learned</h4>
+                <p>
+                  Got introduced to the concept of automation in agriculture — how technology can
+                  reduce human effort in repetitive, large-scale tasks. Learned basic drone
+                  navigation principles (GPS waypoints, altitude control) and how sensor data
+                  (soil moisture, pH) could be logged and transmitted wirelessly. Also thought
+                  through the system design — power limits, payload weight, and data storage.
+                </p>
+              </div>
+
+              <div class="project-detail-block">
+                <h4>Technical Explanation</h4>
+                <p>
+                  A drone-based soil collector would use GPS-based waypoint navigation to follow
+                  a pre-mapped grid across a field. A small servo-motor-controlled scoop would
+                  collect soil samples at defined coordinates. An onboard microcontroller
+                  (like Arduino or Raspberry Pi) could manage the sample collection routine.
+                  Sensor data could be transmitted via MQTT protocol to a base station for
+                  real-time agricultural decision-making.
+                </p>
+              </div>
+
+            </div>
+
+            <div class="project-tags">
+              <span class="tag">Drone Automation</span>
+              <span class="tag">AgriTech</span>
+              <span class="tag">GPS Navigation</span>
+              <span class="tag">IoT Concept</span>
+              <span class="tag">Sensor Data</span>
+            </div>
+
+          </div><!-- /.project-card (Drone) -->
+
+
+          <!-- ===================================================
+               PROJECT 5: VILLAGE NETWORK STABILITY
+               =================================================== -->
+          <div class="project-card">
+
+            <div class="project-header">
+              <h3 class="project-title">📡 Village Network Stability</h3>
+              <span class="project-domain">Networking / Rural Tech</span>
+            </div>
+
+            <p class="project-desc">
+              A research-and-design concept aimed at improving internet connectivity and network
+              reliability in rural villages. Many rural areas in India face issues like inconsistent
+              signal, single point of failure in infrastructure, and lack of affordable access.
+              This project proposed a layered mesh-network approach combined with local caching
+              to provide stable, low-cost internet access even in low-bandwidth conditions.
+            </p>
+
+            <div class="project-details">
+
+              <div class="project-detail-block">
+                <h4>What I Learned</h4>
+                <p>
+                  Studied real challenges in rural internet deployment — terrain issues, power
+                  availability, and infrastructure cost. Learned the difference between star
+                  topology (single point of failure) and mesh topology (multiple redundant paths).
+                  Understood how local DNS caching and content delivery can reduce bandwidth
+                  requirements while keeping commonly used content accessible offline.
+                </p>
+              </div>
+
+              <div class="project-detail-block">
+                <h4>Technical Explanation</h4>
+                <p>
+                  The proposed solution used a mesh network of low-power Wi-Fi nodes (e.g., Raspberry
+                  Pi + TP-Link hardware) with each node acting as both a client and a relay.
+                  A central gateway would connect to a 4G/LTE source; mesh nodes would extend coverage
+                  using the 802.11s mesh protocol. A local proxy-cache server (like Squid) would store
+                  frequently accessed pages. Solar power would address electricity reliability issues.
+                </p>
+              </div>
+
+            </div>
+
+            <div class="project-tags">
+              <span class="tag">Mesh Networking</span>
+              <span class="tag">Rural Connectivity</span>
+              <span class="tag">Network Design</span>
+              <span class="tag">Local Caching</span>
+              <span class="tag">Social Impact</span>
+            </div>
+
+          </div><!-- /.project-card (Village Network) -->
+
+        </div><!-- /.projects-grid -->
+
+        <!-- Footer note -->
+        <div class="card" style="margin-top: 2rem; border-color: rgba(57,255,126,0.15);">
+          <p style="font-size: 0.82rem; color: var(--text-muted); font-family: var(--font-mono);">
+            <span style="color: var(--accent-green);">// note:</span>
+            These projects represent my 1st-year engineering work — a mix of physical models and
+            conceptual tech designs. As I progress through my BTech, I plan to build fully coded,
+            deployable software projects. More coming soon.
+          </p>
+        </div>
+
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; <span>2025</span> Jeet Kedar &mdash; Built with HTML, CSS &amp; JavaScript</p>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks  = document.getElementById('nav-links');
+
+    hamburger.addEventListener('click', function () {
+      navLinks.classList.toggle('open');
+    });
+
+    navLinks.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        navLinks.classList.remove('open');
+      });
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!--
+    contact.html — Contact Page
+    Portfolio of Jeet Kedar | BTech IT | MITAOE
+  -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Jeet Kedar</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>" />
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Extra inline styles only for this page (small additions) -->
+  <style>
+    /* Availability badge */
+    .avail-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.72rem;
+      font-family: var(--font-mono);
+      color: var(--accent-green);
+      background: rgba(57, 255, 126, 0.07);
+      border: 1px solid rgba(57, 255, 126, 0.2);
+      border-radius: 20px;
+      padding: 4px 12px;
+      margin-bottom: 1.5rem;
+    }
+
+    .avail-badge::before {
+      content: '';
+      display: block;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent-green);
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50%       { opacity: 0.3; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">jeet<span>.kedar()</span></a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  <!-- ================================================= -->
+
+  <!-- ===================== MAIN ====================== -->
+  <main class="page-wrapper">
+    <div class="container">
+
+      <section class="contact-section">
+
+        <!-- Page heading -->
+        <div class="section-heading">
+          <p class="section-label">// contact.html</p>
+          <h2>Get in Touch</h2>
+        </div>
+
+        <!-- Availability badge -->
+        <div class="avail-badge">Open to connect &amp; collaborate</div>
+
+        <!-- Two-column layout: info + note card -->
+        <div class="contact-layout">
+
+          <!-- Left: Contact info list -->
+          <div class="contact-info">
+
+            <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 1.5rem; line-height: 1.75;">
+              I'm always happy to connect with fellow students, developers, or anyone
+              curious about technology. Feel free to reach out via email or phone.
+            </p>
+
+            <!-- Email -->
+            <div class="contact-item">
+              <div class="ci-icon">✉️</div>
+              <div>
+                <div class="ci-label">Email</div>
+                <div class="ci-value">
+                  <a href="mailto:jkjeetkedar@gmail.com">jkjeetkedar@gmail.com</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="contact-item">
+              <div class="ci-icon">📞</div>
+              <div>
+                <div class="ci-label">Phone</div>
+                <div class="ci-value">
+                  <a href="tel:+919922930652">+91 9922930652</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Location -->
+            <div class="contact-item">
+              <div class="ci-icon">📍</div>
+              <div>
+                <div class="ci-label">Location</div>
+                <div class="ci-value">Pune, Maharashtra, India</div>
+              </div>
+            </div>
+
+            <!-- College -->
+            <div class="contact-item">
+              <div class="ci-icon">🎓</div>
+              <div>
+                <div class="ci-label">College</div>
+                <div class="ci-value">MITAOE — BTech Information Technology</div>
+              </div>
+            </div>
+
+            <!-- Quick action button -->
+            <div style="margin-top: 1.5rem;">
+              <a href="mailto:jkjeetkedar@gmail.com" class="btn btn-solid">
+                📨 &nbsp;Send an Email
+              </a>
+            </div>
+
+          </div><!-- /.contact-info -->
+
+          <!-- Right: Note card with terminal block -->
+          <div>
+
+            <div class="contact-note">
+              <h3>Let's Connect</h3>
+              <p>
+                Whether you want to discuss a project idea, ask about engineering, or just
+                say hello — I'm open to it. Response time is usually within a day.
+              </p>
+              <p>
+                If you're a recruiter or organization looking for interns or collaborative
+                projects, I'd love to hear from you too.
+              </p>
+
+              <!-- Terminal-style display -->
+              <div class="terminal-block">
+                <div>
+                  <span class="prompt">$ </span>
+                  <span class="cmd">ping jeet.kedar</span>
+                </div>
+                <div class="out">
+                  &gt; PONG — Jeet is available and ready to connect.
+                </div>
+                <div style="margin-top: 0.5rem;">
+                  <span class="prompt">$ </span>
+                  <span class="cmd">whois jeet</span>
+                </div>
+                <div class="out">
+                  &gt; BTech IT | MITAOE<br />
+                  &gt; Python · Java · C · SQL · HTML/CSS<br />
+                  &gt; Interested in: Software, Networking, Tech for Good
+                </div>
+                <div style="margin-top: 0.5rem;">
+                  <span class="prompt">$ </span>
+                  <span class="cmd">mailto jkjeetkedar@gmail.com<span class="cursor" style="height:0.75em;"></span></span>
+                </div>
+              </div><!-- /.terminal-block -->
+
+            </div><!-- /.contact-note -->
+
+            <!-- Extra note below card -->
+            <p class="muted" style="margin-top: 1rem; font-size: 0.78rem;">
+              // No contact form — keeping it simple. Direct email is the best way to reach me.
+            </p>
+
+          </div><!-- /right column -->
+
+        </div><!-- /.contact-layout -->
+
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; <span>2025</span> Jeet Kedar &mdash; Built with HTML, CSS &amp; JavaScript</p>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks  = document.getElementById('nav-links');
+
+    hamburger.addEventListener('click', function () {
+      navLinks.classList.toggle('open');
+    });
+
+    navLinks.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        navLinks.classList.remove('open');
+      });
+    });
+  </script>
+
+</body>
+</html>
